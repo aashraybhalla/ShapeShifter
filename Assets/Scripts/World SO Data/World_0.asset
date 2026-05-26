@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62eff654fb6fd664f95a2ffac0fe5d43, type: 3}
+  m_Name: World_0
+  m_EditorClassIdentifier: 
+  <worldId>k__BackingField:
+    Part1: 893206099
+    Part2: 1338545471
+    Part3: 1177262476
+    Part4: 2256837765
+  worldName: Foundations
+  description: Trust the Basics
+  worldOrder: 0
+  levels:
+  - <levelId>k__BackingField:
+      Part1: 862926826
+      Part2: 1142974240
+      Part3: 2762142870
+      Part4: 1869651968
+    levelName: Level_01
+    <worldId>k__BackingField:
+      Part1: 893206099
+      Part2: 1338545471
+      Part3: 1177262476
+      Part4: 2256837765
+    sceneGroup:
+      groupName: Level_01
+      scenes:
+      - reference:
+          asset: {fileID: 102900000, guid: 7db4c2ab37084be4ca5906e59c04c85b, type: 3}
+          guid: 7db4c2ab37084be4ca5906e59c04c85b
+        sceneType: 0
+      - reference:
+          asset: {fileID: 102900000, guid: 914c8373cddbba44aabe34455d5f87bc, type: 3}
+          guid: 914c8373cddbba44aabe34455d5f87bc
+        sceneType: 5
+  - <levelId>k__BackingField:
+      Part1: 4082698309
+      Part2: 1077030318
+      Part3: 4000442036
+      Part4: 2295424316
+    levelName: Level_02
+    <worldId>k__BackingField:
+      Part1: 893206099
+      Part2: 1338545471
+      Part3: 1177262476
+      Part4: 2256837765
+    sceneGroup:
+      groupName: Level_02
+      scenes:
+      - reference:
+          asset: {fileID: 102900000, guid: 7db4c2ab37084be4ca5906e59c04c85b, type: 3}
+          guid: 7db4c2ab37084be4ca5906e59c04c85b
+        sceneType: 0
+      - reference:
+          asset: {fileID: 102900000, guid: a91249b7d81c2e1479c16773e4a53ab7, type: 3}
+          guid: a91249b7d81c2e1479c16773e4a53ab7
+        sceneType: 5

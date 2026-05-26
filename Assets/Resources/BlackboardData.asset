@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dc80f73b58254049af183497303108c, type: 3}
+  m_Name: BlackboardData
+  m_EditorClassIdentifier: 
+  entries:
+  - key: CurrentGameState
+    type: 5
+    stringValue: 
+    floatValue: 0
+    intValue: 0
+    boolValue: 0
+    vector3Value: {x: 0, y: 0, z: 0}
+    enumValue: 1
+    enumTypeName: GameState
+  - key: CurrentUIState
+    type: 5
+    stringValue: 
+    floatValue: 0
+    intValue: 0
+    boolValue: 0
+    vector3Value: {x: 0, y: 0, z: 0}
+    enumValue: 4
+    enumTypeName: UIState
+  - key: CurrentShapeType
+    type: 5
+    stringValue: 
+    floatValue: 0
+    intValue: 0
+    boolValue: 0
+    vector3Value: {x: 0, y: 0, z: 0}
+    enumValue: 0
+    enumTypeName: ShapeType
+  - key: IsGameComplete
+    type: 3
+    stringValue: 
+    floatValue: 0
+    intValue: 0
+    boolValue: 0
+    vector3Value: {x: 0, y: 0, z: 0}
+    enumValue: 0
+    enumTypeName: 
+  - key: SaveFileExist
+    type: 3
+    stringValue: 
+    floatValue: 0
+    intValue: 0
+    boolValue: 1
+    vector3Value: {x: 0, y: 0, z: 0}
+    enumValue: 0
+    enumTypeName: 
+  - key: RespawnPosition
+    type: 4
+    stringValue: 
+    floatValue: 0
+    intValue: 0
+    boolValue: 0
+    vector3Value: {x: 7.47, y: -3.21, z: 0}
+    enumValue: 0
+    enumTypeName: 
+  - key: CurrentWorldOrder
+    type: 2
+    stringValue: 
+    floatValue: 0
+    intValue: 1
+    boolValue: 0
+    vector3Value: {x: 0, y: 0, z: 0}
+    enumValue: 0
+    enumTypeName: 
+  - key: CurrentLevelOrder
+    type: 2
+    stringValue: 
+    floatValue: 0
+    intValue: 0
+    boolValue: 0
+    vector3Value: {x: 0, y: 0, z: 0}
+    enumValue: 0
+    enumTypeName: 
+  enableDebugLogging: 0
+  suppressOnValidate: 0

@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62eff654fb6fd664f95a2ffac0fe5d43, type: 3}
+  m_Name: World_1
+  m_EditorClassIdentifier: 
+  <worldId>k__BackingField:
+    Part1: 2528564305
+    Part2: 1186449891
+    Part3: 1964025522
+    Part4: 660506337
+  worldName: Friction Fields
+  description: Respect Differences
+  worldOrder: 1
+  levels:
+  - <levelId>k__BackingField:
+      Part1: 4230888913
+      Part2: 1075544945
+      Part3: 784974515
+      Part4: 3243846140
+    levelName: Level_11
+    <worldId>k__BackingField:
+      Part1: 2528564305
+      Part2: 1186449891
+      Part3: 1964025522
+      Part4: 660506337
+    sceneGroup:
+      groupName: Level_11
+      scenes:
+      - reference:
+          asset: {fileID: 102900000, guid: 7db4c2ab37084be4ca5906e59c04c85b, type: 3}
+          guid: 7db4c2ab37084be4ca5906e59c04c85b
+        sceneType: 0
+      - reference:
+          asset: {fileID: 102900000, guid: 034c3d7fd001e0f42bd986953e01653c, type: 3}
+          guid: 034c3d7fd001e0f42bd986953e01653c
+        sceneType: 5
+  - <levelId>k__BackingField:
+      Part1: 548303352
+      Part2: 1311096128
+      Part3: 2477770904
+      Part4: 2462659648
+    levelName: Level_12
+    <worldId>k__BackingField:
+      Part1: 2528564305
+      Part2: 1186449891
+      Part3: 1964025522
+      Part4: 660506337
+    sceneGroup:
+      groupName: Level_12
+      scenes:
+      - reference:
+          asset: {fileID: 102900000, guid: 7db4c2ab37084be4ca5906e59c04c85b, type: 3}
+          guid: 7db4c2ab37084be4ca5906e59c04c85b
+        sceneType: 0
+      - reference:
+          asset: {fileID: 102900000, guid: 94c47dc6a066f1d468af24637fc6c779, type: 3}
+          guid: 94c47dc6a066f1d468af24637fc6c779
+        sceneType: 5
