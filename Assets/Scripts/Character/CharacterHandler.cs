@@ -167,7 +167,7 @@ namespace Character
             inputReader.DashEvent -= OnDashEvent;
             inputReader.ShapeSwitchEvent -= OnShapeSwitchEvent;
             inputReader.SelectShapeEvent -= SelectShapeEvent;
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
             frameVelocity = Vector2.zero;
         }
 
@@ -542,7 +542,7 @@ namespace Character
         {
             if (enableVariableJumpHeight)
             {
-                if (!_endedJumpEarly && !_isGrounded && !frameInput.JumpHeld && rb.velocity.y > 0)
+                if (!_endedJumpEarly && !_isGrounded && !frameInput.JumpHeld && rb.linearVelocity.y > 0)
                     _endedJumpEarly = true;
             }
 
@@ -596,7 +596,7 @@ namespace Character
             int rotationDirection = Mathf.Approximately(frameInput.Move.x, 0f) ? 0 : (frameInput.Move.x > 0 ? -1 : 1);
 
             // Calculate the amount of rotation based on the object's horizontal velocity (slower or faster based on speed)
-            float rotationAmount = CalculateRotationAmount(Mathf.Abs(rb.velocity.x));
+            float rotationAmount = CalculateRotationAmount(Mathf.Abs(rb.linearVelocity.x));
 
             // If the rotation direction changed, reset the target rotation to align with the nearest side
             if (rotationDirection != 0 && rotationDirection != lastRotationDirection)
@@ -608,7 +608,7 @@ namespace Character
             lastRotationDirection = rotationDirection;
 
             // If there is no input and the velocity is below the stop threshold, align the shape to the nearest side
-            if (rotationDirection == 0 && Mathf.Abs(rb.velocity.x) < currentStats.rotationStopThreshold)
+            if (rotationDirection == 0 && Mathf.Abs(rb.linearVelocity.x) < currentStats.rotationStopThreshold)
             {
                 AlignToNearestSide();
             }
@@ -805,7 +805,7 @@ namespace Character
                             dashDirection = new Vector2(frameInput.Move.normalized.x, 0);
                             TrackingCamera.Instance.Shake(0.08f, -dashDirection);
                             StartCoroutine(ApplyForceOverTime(rb, dashDirection * currentStats.dashPower));
-                            rb.velocity = Vector2.zero;
+                            rb.linearVelocity = Vector2.zero;
                             frameVelocity = Vector2.zero;
                         }
 
@@ -838,7 +838,7 @@ namespace Character
             Vector2 targetVelocity = frameVelocity;
 
             // Current velocity
-            Vector2 currentVelocity = rb.velocity;
+            Vector2 currentVelocity = rb.linearVelocity;
 
             // Calculate the force required to reach the target velocity
             Vector2 requiredForce = rb.mass * (targetVelocity - currentVelocity) / Time.fixedDeltaTime;

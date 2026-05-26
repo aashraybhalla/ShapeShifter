@@ -114,7 +114,7 @@ public class MovingPlatform : MonoBehaviour
                               (!cyclic && (nextWaypointIndex >= waypoints.Length || nextWaypointIndex < 0))))
                 {
                     isMoving = false;
-                    platformRb.velocity = Vector3.zero; // Stop movement when done
+                    platformRb.linearVelocity = Vector3.zero; // Stop movement when done
                     return;
                 }
 
@@ -122,7 +122,7 @@ public class MovingPlatform : MonoBehaviour
                 SetupNewPath();
             }
 
-            platformRb.velocity = Vector3.zero; // Stop while waiting
+            platformRb.linearVelocity = Vector3.zero; // Stop while waiting
         }
         else
         {
@@ -132,7 +132,7 @@ public class MovingPlatform : MonoBehaviour
 
             // Calculate the velocity required to reach the target position
             Vector3 requiredVelocity = (targetPosition - platformRb.position) / Time.fixedDeltaTime;
-            platformRb.velocity = requiredVelocity;
+            platformRb.linearVelocity = requiredVelocity;
         }
 
         // Update attached players to follow the platform movement
@@ -140,7 +140,7 @@ public class MovingPlatform : MonoBehaviour
         {
             if (playerRb != null)
             {
-                Vector2 velocityChange = platformRb.velocity; // Relative velocity from the platform
+                Vector2 velocityChange = platformRb.linearVelocity; // Relative velocity from the platform
 
                 // Calculate the force to apply
                 Vector2 requiredForce = playerRb.mass * velocityChange / Time.fixedDeltaTime;
@@ -149,7 +149,7 @@ public class MovingPlatform : MonoBehaviour
                 playerRb.AddForce(requiredForce, ForceMode2D.Force);
 
                 logger.Verbose(LogCategories.Gameplay,
-                    $"Applied force: {requiredForce}, playerRb.velocity: {playerRb.velocity}, platformRb.velocity: {platformRb.velocity}");
+                    $"Applied force: {requiredForce}, playerRb.velocity: {playerRb.linearVelocity}, platformRb.velocity: {platformRb.linearVelocity}");
             }
         }
     }

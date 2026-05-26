@@ -137,13 +137,13 @@ public class MoveableObject : MonoBehaviour
         if (isBoxGrounded)
         {
             // Stop vertical movement if grounded
-            rb.velocity = new Vector2(rb.velocity.x, 0);
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0);
         }
         else
         {
             // Apply custom gravity
-            float newVelocityY = rb.velocity.y + customGravity * Time.fixedDeltaTime;
-            rb.velocity = new Vector2(rb.velocity.x, newVelocityY);
+            float newVelocityY = rb.linearVelocity.y + customGravity * Time.fixedDeltaTime;
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, newVelocityY);
         }
     }
 
@@ -152,7 +152,7 @@ public class MoveableObject : MonoBehaviour
         if (!isPlayerPushing || blackboardData.GetValue<ShapeType>("CurrentShapeType") != ShapeType.Square ||
             (isMovingRight && isWallOnRight) || (!isMovingRight && isWallOnLeft))
         {
-            rb.velocity = new Vector2(0, rb.velocity.y);
+            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
             return;
         }
 
@@ -163,7 +163,7 @@ public class MoveableObject : MonoBehaviour
         velocityX = Mathf.Lerp(velocityX, targetVelocityX, smoothTime);
 
         // Apply movement
-        rb.velocity = new Vector2(velocityX, rb.velocity.y);
+        rb.linearVelocity = new Vector2(velocityX, rb.linearVelocity.y);
         logger.Info(LogCategories.Gameplay,
             $"Player is pushing {gameObject.name} to the {(isMovingRight ? "right" : "left")}");
     }

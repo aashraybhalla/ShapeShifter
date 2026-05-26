@@ -98,7 +98,7 @@ namespace Managers
             Vector3 spawnPoint = blackboardData.GetValue<Vector3>("RespawnPosition");
             playerT.position = spawnPoint;
             playerT.rotation = Quaternion.identity;
-            playerT.GetComponent<Rigidbody2D>().velocity = Vector2.zero;
+            playerT.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
             playerT.parent.gameObject.SetActive(true);
             playerT.GetComponent<CharacterHandler>().ResetLives();
         }
